@@ -123,7 +123,7 @@ foreach ($surface in @('commands/speckit.tasks.md', 'templates/agent-parity-chec
     Assert-DocRequirement ($section.Count -eq 2) "one workflow section in $surface"
     $body = ($section[1] -split '(?m)^## ')[0]
     Assert-DocRequirement ($body -match '(?s)DE: .{40,}EN: .{40,}') "German and English guidance in $surface"
-    foreach ($term in @('regeneration', 'resolved', 'local overrides')) {
+    foreach ($term in @('regeneration', 'resolved', 'local overrides', 'unresolved placeholders', 'invalid script path', 'full composition')) {
         Assert-DocRequirement ($body.Contains($term)) "missing $term in $surface"
     }
 }
