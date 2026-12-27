@@ -1,6 +1,12 @@
 # Agent Parity Governance Preset
 
-<!-- current-package: 0.4.7 -->
+<!-- current-package: 0.5.0 -->
+
+**Pflichtprüfung der Dokumentation / Mandatory documentation review**
+
+DE: Prüfe bei jeder Änderung die Dokumentation während der Planung und erneut am endgültigen Diff. Folge den Leserwegen einschließlich Beispielen und Sprachfassungen. [Prüfe alle gepflegten Agentenflächen und erzeugten Befehle](docs/documentation-parity.md) mit Python 3.9 oder neuer.
+
+EN: Review documentation for each change during planning and again against the final diff. Trace reader paths including examples and language partners. [Check all maintained agent surfaces and generated commands](docs/documentation-parity.md) with Python 3.9 or later.
 
 **Befehlsgleichheit nach Installation / Generated command parity**
 
@@ -12,9 +18,9 @@ DE: Das Installationsbeispiel gilt nach bestätigter Veröffentlichung.
 
 EN: Use the installation example after publication is verified.
 
-Paketkennung: **v0.4.7**. [Vorbereitung und Veröffentlichungsgrenze](docs/release-0.4.7-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht dieser Vorbereitungsstand. Frühere Versionsnachweise unten bleiben historisch.
+Paketkennung: **v0.5.0**. [Vorbereitung und Veröffentlichungsgrenze](docs/release-0.5.0-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht dieser Vorbereitungsstand. Frühere Versionsnachweise unten bleiben historisch.
 
-<span lang="en">Package identity: v0.4.7. The release page and external archive evidence prove publication, not this preparation snapshot. Earlier version records below remain historical.</span>
+<span lang="en">Package identity: v0.5.0. The release page and external archive evidence prove publication, not this preparation snapshot. Earlier version records below remain historical.</span>
 
 [Release-Abschluss und Verbesserungsprofil / Publication closeout and improvement profile](docs/release-0.4.4-validation.md).
 
@@ -36,7 +42,7 @@ Kompositionsdokumentation. Verhalten und Berechtigungsgrenzen bleiben erhalten.
 *Patch 0.4.4 packages the improved bilingual getting-started and composition
 guide. Behavior and authority boundaries remain unchanged.*
 
-Version: `0.4.5`
+Version: `0.5.0`
 Status: Veröffentlichung über die Release-Seite prüfen / verify publication on the release page
 Priority: `60`
 Requires: Spec-Kit `>=0.8.0` (uses the `wrap` and `append` composition
@@ -193,7 +199,7 @@ shared and which are intentionally agent-specific.*
 ### Veröffentlichter Tag / Published Tag
 
 ```bash
-specify preset add --from https://github.com/hindermath/spec-kit-preset-agent-parity-governance/archive/refs/tags/v0.4.7.zip --priority 60
+specify preset add --from https://github.com/hindermath/spec-kit-preset-agent-parity-governance/archive/refs/tags/v0.5.0.zip --priority 60
 specify preset info agent-parity-governance
 ```
 

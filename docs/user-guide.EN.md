@@ -1,8 +1,8 @@
 # User guide: agent-parity-governance
 
-<!-- current-package: 0.4.7 -->
+<!-- current-package: 0.5.0 -->
 
-Package identity: **v0.4.7**. [Preparation and publication boundary](release-0.4.7-validation.md). The release page, not this preparation snapshot, proves publication and the external archive hash. Earlier version records below remain historical.
+Package identity: **v0.5.0**. [Preparation and publication boundary](release-0.5.0-validation.md). The release page, not this preparation snapshot, proves publication and the external archive hash. Earlier version records below remain historical.
 
 [Release-Abschluss und Verbesserungsprofil / Publication closeout and improvement profile](release-0.4.4-validation.md).
 
@@ -29,6 +29,14 @@ Input: Name maintained agent files and one changed shared rule.
 <a id="example"></a>
 
 ## One complete example
+
+Review documentation for every change at planning and again against the
+final diff. A diff shows what changed. Follow all affected links from the
+entry point to guides, examples, templates and language partners. Update
+and check them in the same change. Link both reviews to exactly one decision
+per `changeId`. The [file check and example](documentation-parity.md)
+compare instructions across all declared agents and generated commands.
+Then check the content for accuracy.
 
 1. Describe the bounded task and existing files. Do not silently widen scope.
 2. Use the following example in the agent chat. It is a prompt, not a shell command:
