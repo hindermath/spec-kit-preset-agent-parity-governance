@@ -1,0 +1,24 @@
+{
+  "surfaces": [
+    {
+      "kind": "guidance",
+      "path": "instructions.md",
+      "deviation": {
+        "reason": "Lokale Tastenhilfe / Local keyboard help",
+        "owner": "Docs",
+        "trigger": "CLI update"
+      }
+    },
+    {
+      "kind": "template",
+      "path": "template.md"
+    },
+    {
+      "kind": "command",
+      "path": "generated.md",
+      "template": "template.md",
+      "expected": "approved.md",
+      "templateSha256": "2e469827f05206c6323e01a3de8d344efd6625aedfc164e7d20e4ff146a9be24"
+    }
+  ]
+}

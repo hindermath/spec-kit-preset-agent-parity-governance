@@ -111,3 +111,40 @@ EN: Keep shared rules semantically equivalent across actually maintained agent s
 Keep technical field names and states unchanged; never alter them just to pass.
 See the [English reader path](https://github.com/hindermath/spec-kit-preset-agent-parity-governance/blob/main/docs/user-guide.EN.md)
 for introduction, terms, example, result and troubleshooting.
+
+<!-- documentation-review:start -->
+## Dokumentation bei jeder Änderung prüfen / Review documentation on every change
+
+DE: Prüfe bei der Planung und erneut am endgültigen Diff alle betroffenen Leserwege
+vom Einstieg bis zu Anleitungen, Beispielen, Vorlagen und Sprachfassungen.
+Aktualisiere und prüfe betroffene Dokumente im selben Änderungssatz. Alle
+gepflegten Agentenflächen müssen diese Pflicht erhalten. Belege je Änderung
+genau eine Entscheidung im gemeinsamen Nachweis. Fehlende oder veraltete
+Anweisungen blockieren den Abschluss.
+
+EN: At planning and again against the final diff, trace affected reader paths
+from entry points to guides, examples, templates and language partners.
+Update and verify affected documents in the same change. Every maintained
+agent surface must carry this obligation. Record exactly one decision per
+change in the shared evidence. Missing or stale instructions block closeout.
+
+- `schemaVersion` 1.2 · sortierte Pfade / sorted paths `changedPaths` · `changeSetSha256`
+- Je / per `changeId` — `UpdateRequired` | `NoUpdateRequired` | `GeneratedUpdate` | `FollowUp`
+- Nachweise / evidence — `planningReview`, `finalReview`, `affectedDocuments`,
+  `reviewedDocuments`, `validationResults`, `exampleVerification`, `languageParity`
+<!-- documentation-review:end -->
+
+DE: Prüfe das vollständige Projektinventar mit dem lesenden Paketwerkzeug
+`scripts/check-documentation-parity.py` und dem Pfad zu `surfaces.json`.
+Belege Ergebnis und fachliche Prüfung. Fehlende Dateien, ungeklärte Unterschiede
+oder fehlerhafte Ausgaben bleiben offen. Erhalte lokale Ergänzungen.
+
+EN: Check the full project inventory using the package's read-only
+`scripts/check-documentation-parity.py` with the path to `surfaces.json`.
+Record the result and content review. Missing files, unexplained differences
+or incorrect outputs remain open. Preserve local extensions.
+
+- [ ] DE: Je Fläche Quelle, aufgelösten Pfad, Soll und Ist, lokale Ergänzungen und Nachprüfung belegen. Für bewusste Abweichungen Grund, Zuständigkeit und Anlass der erneuten Prüfung nennen. Die gemeinsame Prüfpflicht bleibt bestehen.
+- [ ] EN: For each surface record source, resolved path, expected and actual output, local extensions and recheck. For intentional deviations give reason, owner and review trigger. The shared review remains mandatory.
+- [ ] DE: Planung und endgültigen Diff mit demselben Eintrag verknüpfen. Nach jeder weiteren Änderung erneut prüfen.
+- [ ] EN: Link planning and the final diff to the same entry. Recheck after any further change.

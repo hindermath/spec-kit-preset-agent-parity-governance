@@ -1,10 +1,10 @@
 # Nutzungsleitfaden: agent-parity-governance
 
-<!-- current-package: 0.4.7 -->
+<!-- current-package: 0.5.0 -->
 
-Paketkennung: **v0.4.7**. [Vorbereitung und Veröffentlichungsgrenze](release-0.4.7-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht dieser Vorbereitungsstand. Frühere Versionsnachweise unten bleiben historisch.
+Paketkennung: **v0.5.0**. [Vorbereitung und Veröffentlichungsgrenze](release-0.5.0-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht dieser Vorbereitungsstand. Frühere Versionsnachweise unten bleiben historisch.
 
-<span lang="en">Package identity: v0.4.7. The release page and external archive evidence prove publication, not this preparation snapshot. Earlier version records below remain historical.</span>
+<span lang="en">Package identity: v0.5.0. The release page and external archive evidence prove publication, not this preparation snapshot. Earlier version records below remain historical.</span>
 
 [Release-Abschluss und Verbesserungsprofil / Publication closeout and improvement profile](release-0.4.4-validation.md).
 
@@ -31,6 +31,15 @@ Eingabe: Benenne die gepflegten Agenten-Dateien und genau eine geänderte gemein
 <a id="example"></a>
 
 ## Ein vollständiges Beispiel
+
+Prüfe für jede Änderung die Dokumentation zuerst bei der Planung und erneut am
+endgültigen Diff. Ein Diff zeigt, was sich geändert hat. Folge vom Einstieg
+allen betroffenen Verweisen bis zu Anleitungen, Beispielen, Vorlagen und
+Sprachfassungen. Aktualisiere und prüfe sie gemeinsam mit der Änderung.
+Verknüpfe beide Prüfungen mit genau einer Entscheidung je `changeId`.
+Die [Dateiprüfung mit Beispiel](documentation-parity.md) vergleicht die
+Anweisungen aller deklarierten Agenten und die erzeugten Befehle. Prüfe
+anschließend selbst, ob der Inhalt fachlich stimmt.
 
 1. Beschreibe den begrenzten Auftrag und vorhandene Dateien. Scope nicht still erweitern.
 2. Nutze das folgende Beispiel im Agentenchat. Es ist ein Prompt, kein Shell-Befehl:

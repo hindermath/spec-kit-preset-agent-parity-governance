@@ -1,13 +1,13 @@
 {
   "id": "agent-parity-governance",
-  "version": "0.4.7",
+  "version": "0.5.0",
   "priority": 60,
   "readers": [
     "docs/user-guide.md",
     "docs/user-guide.EN.md",
     "docs/documentation-closeout.md"
   ],
-  "sourceBaseCommit": "bc9536591250b4eb83be25d221635fba3e4ebd05",
+  "sourceBaseCommit": "b9faa6c185730b47403c13968cb91c23439bd429",
   "preserveHistoricalEvidence": true,
   "publicationEvidenceVersion": "0.4.4"
 }
