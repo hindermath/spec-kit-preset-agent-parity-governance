@@ -1,8 +1,8 @@
 # User guide: agent-parity-governance
 
-<!-- current-package: 0.4.6 -->
+<!-- current-package: 0.4.7 -->
 
-Package identity: **v0.4.6**. [Preparation and publication boundary](release-0.4.6-validation.md). The release page, not this preparation snapshot, proves publication and the external archive hash. Earlier version records below remain historical.
+Package identity: **v0.4.7**. [Preparation and publication boundary](release-0.4.7-validation.md). The release page, not this preparation snapshot, proves publication and the external archive hash. Earlier version records below remain historical.
 
 [Release-Abschluss und Verbesserungsprofil / Publication closeout and improvement profile](release-0.4.4-validation.md).
 
@@ -96,3 +96,9 @@ These names identify available starters; they are not an instruction to create e
 - [Manifest and prerequisites](../preset.yml)
 - [Stable command-role contract](../model-routing.json)
 - [Documentation scope, review and test limits](documentation-closeout.md)
+
+## Generated command parity
+
+After installation and update, compare each enabled agent’s resolved command, roles, templates and help with the approved source. Record missing and stale content separately from required regeneration. Preserve local overrides, preview changes and compare again after authorized regeneration. Missing contributions, unresolved placeholders or an invalid script path in a generated command block acceptance. For multiple sources verify the full composition. Regenerate affected outputs from that verified composition.
+
+Agent · versioned source · resolved path · expected/actual · local override · action · recheck. Current help with a stale template still fails parity.

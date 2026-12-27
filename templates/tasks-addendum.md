@@ -21,3 +21,6 @@
 - Each task must name the target evidence file, the standard or governance checkpoint, and the expected decision: `Applicable`, `N/A`, or `Open`.
 - Add tasks to fill evidence rows with reviewer, date, evidence path, residual risk, and follow-up where relevant.
 - Add tasks to verify that no relevant checkpoint was silently omitted.
+
+- [ ] DE: Agent · Quelle und Version · aufgelöster Pfad · Soll/Ist · lokale Ergänzung · Maßnahme · Nachprüfung. Ist die Hilfe aktuell, die Vorlage aber veraltet, bleibt die Abweichung offen.
+- [ ] EN: Agent · versioned source · resolved path · expected/actual · local override · action · recheck. Current help with a stale template still fails parity.
