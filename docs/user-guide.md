@@ -1,10 +1,10 @@
 # Nutzungsleitfaden: agent-parity-governance
 
-<!-- current-package: 0.4.6 -->
+<!-- current-package: 0.4.7 -->
 
-Paketkennung: **v0.4.6**. [Vorbereitung und Veröffentlichungsgrenze](release-0.4.6-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht dieser Vorbereitungsstand. Frühere Versionsnachweise unten bleiben historisch.
+Paketkennung: **v0.4.7**. [Vorbereitung und Veröffentlichungsgrenze](release-0.4.7-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht dieser Vorbereitungsstand. Frühere Versionsnachweise unten bleiben historisch.
 
-<span lang="en">Package identity: v0.4.6. The release page and external archive evidence prove publication, not this preparation snapshot. Earlier version records below remain historical.</span>
+<span lang="en">Package identity: v0.4.7. The release page and external archive evidence prove publication, not this preparation snapshot. Earlier version records below remain historical.</span>
 
 [Release-Abschluss und Verbesserungsprofil / Publication closeout and improvement profile](release-0.4.4-validation.md).
 
@@ -98,3 +98,9 @@ Diese Namen bezeichnen verfügbare Starter; sie sind kein Auftrag, jede Datei an
 - [Manifest und Voraussetzungen](../preset.yml)
 - [Stabiler Command-Rollenvertrag](../model-routing.json)
 - [Dokumentationsumfang, Sichtung und Prüfgrenzen](documentation-closeout.md)
+
+## Befehlsgleichheit nach Installation
+
+Prüfe nach Installation und Aktualisierung je aktiviertem Agenten den tatsächlich aufgelösten Befehl, Rollen, Vorlagen und Hilfe gegen die freigegebene Quelle. Erfasse fehlende Einträge und veraltete Inhalte getrennt vom Bedarf zur Neugenerierung. Sichere lokale Ergänzungen, prüfe die Vorschau und vergleiche nach genehmigter Neugenerierung erneut.
+
+Agent · Quelle und Version · aufgelöster Pfad · Soll/Ist · lokale Ergänzung · Maßnahme · Nachprüfung. Ist die Hilfe aktuell, die Vorlage aber veraltet, bleibt die Abweichung offen.

@@ -6,6 +6,12 @@ Before continuing, apply the Agent Parity Governance preset:
   local constitution mirror
 - add a parity-verification task using the agent-parity checklist
 
+## Befehlsgleichheit nach Installation / Generated command parity
+
+DE: Prüfe nach Installation und Aktualisierung je aktiviertem Agenten den tatsächlich aufgelösten Befehl, Rollen, Vorlagen und Hilfe gegen die freigegebene Quelle. Erfasse fehlende Einträge und veraltete Inhalte getrennt vom Bedarf zur Neugenerierung. Sichere lokale Ergänzungen, prüfe die Vorschau und vergleiche nach genehmigter Neugenerierung erneut.
+
+EN: After installation and update, compare each enabled agent’s resolved command, roles, templates and help with the approved source. Record missing and stale content separately from required regeneration. Preserve local overrides, preview changes and compare again after authorized regeneration.
+
 {CORE_TEMPLATE}
 
 Audit-ready evidence requirement:

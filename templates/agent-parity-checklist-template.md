@@ -91,6 +91,15 @@ confirm whether the shared rule landed.
 - Required follow-up commits:
 - Re-verification trigger:
 
+## Befehlsgleichheit nach Installation / Generated command parity
+
+DE: Prüfe nach Installation und Aktualisierung je aktiviertem Agenten den tatsächlich aufgelösten Befehl, Rollen, Vorlagen und Hilfe gegen die freigegebene Quelle. Erfasse fehlende Einträge und veraltete Inhalte getrennt vom Bedarf zur Neugenerierung. Sichere lokale Ergänzungen, prüfe die Vorschau und vergleiche nach genehmigter Neugenerierung erneut.
+
+EN: After installation and update, compare each enabled agent’s resolved command, roles, templates and help with the approved source. Record missing and stale content separately from required regeneration. Preserve local overrides, preview changes and compare again after authorized regeneration.
+
+- [ ] DE: Agent · Quelle und Version · aufgelöster Pfad · Soll/Ist · lokale Ergänzung · Maßnahme · Nachprüfung. Ist die Hilfe aktuell, die Vorlage aber veraltet, bleibt die Abweichung offen.
+- [ ] EN: Agent · versioned source · resolved path · expected/actual · local override · action · recheck. Current help with a stale template still fails parity.
+
 ## Nutzungshilfe / Reader help
 
 DE: Gemeinsame Regeln auf tatsächlich gepflegten Agentenflächen inhaltlich gleich halten. Diese Vorlage ist ein auszufüllender Starter, kein bestandener Nachweis. Vorhandene passende Evidence weiterverwenden.
