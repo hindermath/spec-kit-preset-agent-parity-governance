@@ -1,110 +1,91 @@
 {
   "schemaVersion": "1.2",
-  "feature": "agent-parity",
+  "feature": "preset-learner-documentation",
   "entries": [
     {
       "changeId": "CHG001",
-      "scope": "validate documentation rules across declared agent surfaces",
+      "scope": "Align preset entry points, German and English guides and practical examples",
       "decision": "UpdateRequired",
-      "rationale": "Public workflow and examples must describe the mandatory documentation reviews.",
+      "rationale": "Learners need the same starting conditions, instructions and limits across languages and projects.",
       "documents": [
+        "README.EN.md",
         "README.md",
-        "commands/speckit.plan.md",
-        "commands/speckit.specify.md",
-        "commands/speckit.tasks.md",
-        "docs/documentation-closeout.md",
-        "docs/documentation-parity.md",
-        "docs/release-0.5.0-validation.md",
         "docs/user-guide.EN.md",
         "docs/user-guide.md"
       ],
       "owner": "Maintainer",
       "audiences": [
-        "Maintainers",
-        "Contributors",
-        "Agents"
+        "Apprentices",
+        "Trainers",
+        "Contributors"
       ],
       "readerPaths": [
-        "README.md -> docs/documentation-parity.md"
+        "README.md -> docs/user-guide.md",
+        "README.EN.md -> docs/user-guide.EN.md"
       ],
-      "canonicalSource": "docs/documentation-parity.md",
-      "navigationImpact": "Updated the introduction and linked review instructions",
+      "canonicalSource": "README.md",
+      "navigationImpact": "Linked the two introductions, guides and technical reference",
       "documentClass": "ActiveSemantic",
-      "languageStrategy": "German first and English second in one file.",
+      "languageStrategy": "German first with linked English README and user guide.",
       "languagePartners": [
+        "README.EN.md",
         "docs/user-guide.EN.md"
       ],
-      "platformAndExampleProof": "macOS: 11 parity tests, inventory example, documentation and history checks. Reviewed the three composed commands and guidance.",
+      "platformAndExampleProof": "macOS: checked both guides against the package and roles. Ran the documentation checks and verified info and resolve in a disposable project with all sixteen local presets. Native Windows and Linux execution and assistive technology acceptance remain unverified locally.",
       "distributionClass": "sourceOnly",
       "homeSyncRequired": false,
-      "evidence": "docs/documentation-parity.md",
-      "risk": "A stale reader path can give incorrect completion instructions.",
+      "evidence": "README.md",
+      "risk": "Outdated instructions can cause users to work in the wrong project or apply the wrong version.",
       "criticality": "Usage",
-      "reevaluationTrigger": "A public command or reader path changes.",
-      "planningReview": "Trace installation, commands, templates, bilingual guides, examples and the review workflow before implementation.",
-      "finalReview": "macOS: 11 parity tests, inventory example, documentation and history checks. Reviewed the three composed commands and guidance.",
+      "reevaluationTrigger": "A command, version, learner requirement or supported platform changes.",
+      "planningReview": "Trace both languages from the README to setup, examples, troubleshooting and the declared commands.",
+      "finalReview": "macOS: checked both guides against the package and roles. Ran the documentation checks and verified info and resolve in a disposable project with all sixteen local presets.",
       "affectedDocuments": [
+        "README.EN.md",
         "README.md",
-        "commands/speckit.plan.md",
-        "commands/speckit.specify.md",
-        "commands/speckit.tasks.md",
-        "docs/documentation-closeout.md",
-        "docs/documentation-parity.md",
-        "docs/release-0.5.0-validation.md",
         "docs/user-guide.EN.md",
         "docs/user-guide.md"
       ],
       "reviewedDocuments": [
+        "README.EN.md",
         "README.md",
-        "commands/speckit.plan.md",
-        "commands/speckit.specify.md",
-        "commands/speckit.tasks.md",
-        "docs/documentation-closeout.md",
-        "docs/documentation-parity.md",
-        "docs/release-0.5.0-validation.md",
         "docs/user-guide.EN.md",
         "docs/user-guide.md"
       ],
       "validationResults": [
-        "PASS macOS: 11 parity tests, inventory example, documentation and history checks. Reviewed the three composed commands and guidance."
+        "PASS macOS: checked both guides against the package and roles. Ran the documentation checks and verified info and resolve in a disposable project with all sixteen local presets."
       ],
-      "exampleVerification": "macOS: 11 parity tests, inventory example, documentation and history checks. Reviewed the three composed commands and guidance.",
-      "languageParity": "Reviewed German and English guides and shared command templates"
+      "exampleVerification": "macOS: checked both guides against the package and roles. Ran the documentation checks and verified info and resolve in a disposable project with all sixteen local presets.",
+      "languageParity": "German and English cover the same audience and steps. Manual accessibility verification remains open.",
+      "exampleChecks": [
+        {
+          "document": "docs/user-guide.md",
+          "contains": [
+            "specify preset info agent-parity-governance",
+            "specify preset resolve ",
+            "v0.5.0"
+          ],
+          "workingDirectory": ".",
+          "file": "preset.yml"
+        },
+        {
+          "document": "docs/user-guide.EN.md",
+          "contains": [
+            "specify preset info agent-parity-governance",
+            "specify preset resolve ",
+            "v0.5.0"
+          ],
+          "workingDirectory": ".",
+          "file": "preset.yml"
+        }
+      ]
     }
   ],
   "changedPaths": [
-    ".github/documentation-paths.json",
-    ".github/documentation_ci.py",
-    ".github/documentation_impact.py",
-    ".github/workflows/documentation-closeout.yml",
-    ".github/workflows/documentation-impact.yml",
+    "README.EN.md",
     "README.md",
-    "commands/speckit.plan.md",
-    "commands/speckit.specify.md",
-    "commands/speckit.tasks.md",
-    "docs/documentation-closeout.md",
-    "docs/documentation-parity.md",
-    "docs/release-0.5.0-preparation.json",
-    "docs/release-0.5.0-validation.md",
     "docs/user-guide.EN.md",
-    "docs/user-guide.md",
-    "preset.yml",
-    "scripts/check-documentation-parity.py",
-    "templates/agent-file-addendum.md",
-    "templates/agent-parity-checklist-template.md",
-    "templates/constitution-addendum.md",
-    "templates/plan-addendum.md",
-    "templates/spec-addendum.md",
-    "templates/tasks-addendum.md",
-    "tests/fixtures/documentation-package.json",
-    "tests/fixtures/documentation-targets.json",
-    "tests/fixtures/parity/approved.md",
-    "tests/fixtures/parity/generated.md",
-    "tests/fixtures/parity/instructions.md",
-    "tests/fixtures/parity/surfaces.json",
-    "tests/fixtures/parity/template.md",
-    "tests/test-documentation-parity.py",
-    "tests/test-release-status.ps1"
+    "docs/user-guide.md"
   ],
-  "changeSetSha256": "f428e5cf2402b34be7ed7cd59d7f4a6dd00ddad216db7c9334564f4d2838ca68"
+  "changeSetSha256": "97f48924f753cc332951a7ebc0c271d95c2664a8e96042920d9e17c2a95b032f"
 }
