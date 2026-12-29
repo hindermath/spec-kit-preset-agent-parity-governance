@@ -53,6 +53,14 @@ class ParityTests(unittest.TestCase):
         self.assertIn(message, result.stderr + result.stdout)
         self.assertEqual(before, {p: p.read_bytes() for p in self.root.rglob("*") if p.is_file()})
 
+    def test_independent_inventory(self):
+        self.put(self.inventory.name, json.dumps({"surfaces": self.rows}))
+        command = [sys.executable, "-B", str(CHECK), str(self.inventory), "--required", "Agent.md"]
+        self.assertEqual(subprocess.run(command, capture_output=True).returncode, 0)
+        self.put("omitted.md", self.rule)
+        self.assertEqual(subprocess.run(command + ["--required", "omitted.md"],
+                                        capture_output=True).returncode, 1)
+
     def test_shipped_guidance(self):
         self.assertIn(START, self.rule)
         mandatory = self.rule.split(START)[1].split(END)[0]
@@ -70,6 +78,17 @@ class ParityTests(unittest.TestCase):
             self.assertIn(START + mandatory + END, text, path)
             if path.parent.name == "commands":
                 self.assertEqual(text.count("{CORE_TEMPLATE}"), 1, path)
+
+    def test_installed_checker_path(self):
+        # DE: Spec Kit schreibt einen bloßen Skriptpfad in den Core-Ordner um.
+        # EN: Spec Kit rewrites a bare script path into the core directory.
+        installed = ".specify/presets/agent-parity-governance/scripts/check-documentation-parity.py"
+        for name in ("commands/speckit.tasks.md", "templates/tasks-addendum.md",
+                     "templates/agent-parity-checklist-template.md"):
+            text = (ROOT / name).read_text(encoding="utf-8")
+            self.assertIn(installed, text, name)
+            self.assertNotIn("`scripts/check-documentation-parity.py`", text, name)
+        self.assertTrue((ROOT / installed.split("agent-parity-governance/")[1]).is_file())
 
     def test_extensions_deviation_and_crlf(self):
         self.check(0, "PASS")

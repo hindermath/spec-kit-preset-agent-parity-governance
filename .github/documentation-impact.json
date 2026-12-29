@@ -1,91 +1,15 @@
 {
-  "schemaVersion": "1.2",
-  "feature": "agent-parity",
-  "entries": [
-    {
-      "changeId": "CHG001",
-      "scope": "validate documentation rules across declared agent surfaces",
-      "decision": "UpdateRequired",
-      "rationale": "Public workflow and examples must describe the mandatory documentation reviews.",
-      "documents": [
-        "README.md",
-        "commands/speckit.plan.md",
-        "commands/speckit.specify.md",
-        "commands/speckit.tasks.md",
-        "docs/documentation-closeout.md",
-        "docs/documentation-parity.md",
-        "docs/release-0.5.0-validation.md",
-        "docs/user-guide.EN.md",
-        "docs/user-guide.md"
-      ],
-      "owner": "Maintainer",
-      "audiences": [
-        "Maintainers",
-        "Contributors",
-        "Agents"
-      ],
-      "readerPaths": [
-        "README.md -> docs/documentation-parity.md"
-      ],
-      "canonicalSource": "docs/documentation-parity.md",
-      "navigationImpact": "Updated the introduction and linked review instructions",
-      "documentClass": "ActiveSemantic",
-      "languageStrategy": "German first and English second in one file.",
-      "languagePartners": [
-        "docs/user-guide.EN.md"
-      ],
-      "platformAndExampleProof": "macOS: 11 parity tests, inventory example, documentation and history checks. Reviewed the three composed commands and guidance.",
-      "distributionClass": "sourceOnly",
-      "homeSyncRequired": false,
-      "evidence": "docs/documentation-parity.md",
-      "risk": "A stale reader path can give incorrect completion instructions.",
-      "criticality": "Usage",
-      "reevaluationTrigger": "A public command or reader path changes.",
-      "planningReview": "Trace installation, commands, templates, bilingual guides, examples and the review workflow before implementation.",
-      "finalReview": "macOS: 11 parity tests, inventory example, documentation and history checks. Reviewed the three composed commands and guidance.",
-      "affectedDocuments": [
-        "README.md",
-        "commands/speckit.plan.md",
-        "commands/speckit.specify.md",
-        "commands/speckit.tasks.md",
-        "docs/documentation-closeout.md",
-        "docs/documentation-parity.md",
-        "docs/release-0.5.0-validation.md",
-        "docs/user-guide.EN.md",
-        "docs/user-guide.md"
-      ],
-      "reviewedDocuments": [
-        "README.md",
-        "commands/speckit.plan.md",
-        "commands/speckit.specify.md",
-        "commands/speckit.tasks.md",
-        "docs/documentation-closeout.md",
-        "docs/documentation-parity.md",
-        "docs/release-0.5.0-validation.md",
-        "docs/user-guide.EN.md",
-        "docs/user-guide.md"
-      ],
-      "validationResults": [
-        "PASS macOS: 11 parity tests, inventory example, documentation and history checks. Reviewed the three composed commands and guidance."
-      ],
-      "exampleVerification": "macOS: 11 parity tests, inventory example, documentation and history checks. Reviewed the three composed commands and guidance.",
-      "languageParity": "Reviewed German and English guides and shared command templates"
-    }
-  ],
   "changedPaths": [
-    ".github/documentation-paths.json",
     ".github/documentation_ci.py",
     ".github/documentation_impact.py",
-    ".github/workflows/documentation-closeout.yml",
-    ".github/workflows/documentation-impact.yml",
     "README.md",
     "commands/speckit.plan.md",
     "commands/speckit.specify.md",
     "commands/speckit.tasks.md",
     "docs/documentation-closeout.md",
     "docs/documentation-parity.md",
-    "docs/release-0.5.0-preparation.json",
-    "docs/release-0.5.0-validation.md",
+    "docs/release-0.6.0-preparation.json",
+    "docs/release-0.6.0-validation.md",
     "docs/user-guide.EN.md",
     "docs/user-guide.md",
     "preset.yml",
@@ -106,5 +30,192 @@
     "tests/test-documentation-parity.py",
     "tests/test-release-status.ps1"
   ],
-  "changeSetSha256": "f428e5cf2402b34be7ed7cd59d7f4a6dd00ddad216db7c9334564f4d2838ca68"
+  "changeSetSha256": "4bcc060562faf7af6c0369b1c03e8867d9f33fdf56fd1188b74b4938c2ce989b",
+  "schemaVersion": "1.2",
+  "feature": "field-review-agent-parity",
+  "entries": [
+    {
+      "changeId": "CHG001",
+      "scope": "feat: compare declared surfaces with an independent inventory",
+      "decision": "UpdateRequired",
+      "rationale": "The procedure and its examples must match the new checks and handoff rules.",
+      "documents": [
+        "README.md",
+        "commands/speckit.plan.md",
+        "commands/speckit.specify.md",
+        "commands/speckit.tasks.md",
+        "docs/documentation-closeout.md",
+        "docs/documentation-parity.md",
+        "docs/release-0.6.0-validation.md",
+        "docs/user-guide.EN.md",
+        "docs/user-guide.md",
+        "templates/agent-file-addendum.md",
+        "templates/agent-parity-checklist-template.md",
+        "templates/constitution-addendum.md",
+        "templates/plan-addendum.md",
+        "templates/spec-addendum.md",
+        "templates/tasks-addendum.md",
+        "tests/fixtures/parity/approved.md",
+        "tests/fixtures/parity/instructions.md",
+        "tests/fixtures/parity/template.md"
+      ],
+      "owner": "Maintainer",
+      "audiences": [
+        "Contributors",
+        "Maintainers",
+        "Learners"
+      ],
+      "readerPaths": [
+        "README.md",
+        "docs/documentation-parity.md"
+      ],
+      "canonicalSource": "docs/documentation-parity.md",
+      "navigationImpact": "Checked the entry points, local references and affected command paths.",
+      "documentClass": "ActiveSemantic",
+      "languageStrategy": "German first, English second for shared instructions.",
+      "languagePartners": [],
+      "platformAndExampleProof": "12 parity tests including a missing required file. Verified in isolated macOS test copies.",
+      "distributionClass": "sourceOnly",
+      "homeSyncRequired": false,
+      "evidence": "docs/documentation-parity.md",
+      "risk": "An incomplete review can leave a stale handoff or missing instructions.",
+      "criticality": "Usage",
+      "reevaluationTrigger": "Change to a validator, command, generator or reader entry point.",
+      "planningReview": "Traced command, template, agent and reader surfaces before editing.",
+      "finalReview": "Reviewed the cumulative Git diff, changed guidance and test evidence.",
+      "exampleVerification": "12 parity tests including a missing required file. Verified in isolated macOS test copies.",
+      "languageParity": "Reviewed paired German and English requirements.",
+      "reviewedDocuments": [
+        "README.md",
+        "commands/speckit.plan.md",
+        "commands/speckit.specify.md",
+        "commands/speckit.tasks.md",
+        "docs/documentation-closeout.md",
+        "docs/documentation-parity.md",
+        "docs/release-0.6.0-validation.md",
+        "docs/user-guide.EN.md",
+        "docs/user-guide.md",
+        "templates/agent-file-addendum.md",
+        "templates/agent-parity-checklist-template.md",
+        "templates/constitution-addendum.md",
+        "templates/plan-addendum.md",
+        "templates/spec-addendum.md",
+        "templates/tasks-addendum.md",
+        "tests/fixtures/parity/approved.md",
+        "tests/fixtures/parity/instructions.md",
+        "tests/fixtures/parity/template.md"
+      ],
+      "affectedDocuments": [
+        "README.md",
+        "commands/speckit.plan.md",
+        "commands/speckit.specify.md",
+        "commands/speckit.tasks.md",
+        "docs/documentation-closeout.md",
+        "docs/documentation-parity.md",
+        "docs/release-0.6.0-validation.md",
+        "docs/user-guide.EN.md",
+        "docs/user-guide.md",
+        "templates/agent-file-addendum.md",
+        "templates/agent-parity-checklist-template.md",
+        "templates/constitution-addendum.md",
+        "templates/plan-addendum.md",
+        "templates/spec-addendum.md",
+        "templates/tasks-addendum.md",
+        "tests/fixtures/parity/approved.md",
+        "tests/fixtures/parity/instructions.md",
+        "tests/fixtures/parity/template.md"
+      ],
+      "validationResults": [
+        "PASS 13 parity tests including a missing required file. Verified in isolated macOS test copies.",
+        "PASS three-file parity example including local F1 hint and template digest",
+        "PASS v0.6.0 manifest, install examples, documentation and release record checks"
+      ],
+      "changedPaths": [
+        ".github/documentation_ci.py",
+        ".github/documentation_impact.py",
+        "README.md",
+        "commands/speckit.plan.md",
+        "commands/speckit.specify.md",
+        "commands/speckit.tasks.md",
+        "docs/documentation-closeout.md",
+        "docs/documentation-parity.md",
+        "docs/release-0.6.0-preparation.json",
+        "docs/release-0.6.0-validation.md",
+        "docs/user-guide.EN.md",
+        "docs/user-guide.md",
+        "preset.yml",
+        "scripts/check-documentation-parity.py",
+        "templates/agent-file-addendum.md",
+        "templates/agent-parity-checklist-template.md",
+        "templates/constitution-addendum.md",
+        "templates/plan-addendum.md",
+        "templates/spec-addendum.md",
+        "templates/tasks-addendum.md",
+        "tests/fixtures/documentation-package.json",
+        "tests/fixtures/documentation-targets.json",
+        "tests/fixtures/parity/approved.md",
+        "tests/fixtures/parity/instructions.md",
+        "tests/fixtures/parity/surfaces.json",
+        "tests/fixtures/parity/template.md",
+        "tests/test-documentation-parity.py",
+        "tests/test-release-status.ps1"
+      ]
+    },
+    {
+      "changeId": "CHG002",
+      "scope": "Generate example command from fixture template",
+      "decision": "GeneratedUpdate",
+      "rationale": "The procedure and its examples must match the new checks and handoff rules.",
+      "documents": [
+        "tests/fixtures/parity/generated.md"
+      ],
+      "owner": "Maintainer",
+      "audiences": [
+        "Contributors",
+        "Maintainers",
+        "Learners"
+      ],
+      "readerPaths": [
+        "README.md",
+        "docs/documentation-parity.md"
+      ],
+      "canonicalSource": "tests/fixtures/parity/template.md",
+      "navigationImpact": "Checked the entry points, local references and affected command paths.",
+      "documentClass": "ActiveSemantic",
+      "languageStrategy": "German first, English second for shared instructions.",
+      "languagePartners": [],
+      "platformAndExampleProof": "12 parity tests including a missing required file. Verified in isolated macOS test copies.",
+      "distributionClass": "sourceOnly",
+      "homeSyncRequired": false,
+      "evidence": "docs/documentation-parity.md",
+      "risk": "An incomplete review can leave a stale handoff or missing instructions.",
+      "criticality": "Usage",
+      "reevaluationTrigger": "Change to a validator, command, generator or reader entry point.",
+      "planningReview": "Traced command, template, agent and reader surfaces before editing.",
+      "finalReview": "Reviewed the cumulative Git diff, changed guidance and test evidence.",
+      "exampleVerification": "12 parity tests including a missing required file. Verified in isolated macOS test copies.",
+      "languageParity": "Reviewed paired German and English requirements.",
+      "reviewedDocuments": [
+        "tests/fixtures/parity/template.md",
+        "tests/fixtures/parity/generated.md"
+      ],
+      "affectedDocuments": [
+        "tests/fixtures/parity/generated.md"
+      ],
+      "validationResults": [
+        "PASS 12 parity tests including a missing required file. Verified in isolated macOS test copies.",
+        "PASS three-file parity example including local F1 hint and template digest"
+      ],
+      "changedPaths": [
+        "tests/fixtures/parity/generated.md"
+      ],
+      "generatedSource": {
+        "path": "tests/fixtures/parity/template.md",
+        "renderer": "Replace {CORE_TEMPLATE} with bilingual fixture title",
+        "outputs": {
+          "tests/fixtures/parity/generated.md": "b0d3c6094b8d7c1b742f789cfc50ec594abdc95ee31868fe16b26d74631610e7"
+        }
+      }
+    }
+  ]
 }
