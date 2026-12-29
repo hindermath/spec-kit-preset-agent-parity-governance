@@ -126,9 +126,8 @@
         "tests/fixtures/parity/template.md"
       ],
       "validationResults": [
-        "PASS 12 parity tests including a missing required file. Verified in isolated macOS test copies.",
+        "PASS 13 parity tests including a missing required file. Verified in isolated macOS test copies.",
         "PASS three-file parity example including local F1 hint and template digest",
-        "PASS v0.6.0 manifest, install examples, documentation and release record checks",
         "PASS v0.6.0 manifest, install examples, documentation and release record checks"
       ],
       "changedPaths": [
