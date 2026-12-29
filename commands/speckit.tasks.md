@@ -66,12 +66,12 @@ receipts. Link the new ID to the former ID, digest, base, scope and reason.
 <!-- documentation-review:end -->
 
 DE: Prüfe das vollständige Projektinventar mit dem lesenden Paketwerkzeug
-`scripts/check-documentation-parity.py` und dem Pfad zu `surfaces.json`.
+`.specify/presets/agent-parity-governance/scripts/check-documentation-parity.py` und dem Pfad zu `surfaces.json`.
 Belege Ergebnis und fachliche Prüfung. Fehlende Dateien, ungeklärte Unterschiede
 oder fehlerhafte Ausgaben bleiben offen. Erhalte lokale Ergänzungen.
 
 EN: Check the full project inventory using the package's read-only
-`scripts/check-documentation-parity.py` with the path to `surfaces.json`.
+`.specify/presets/agent-parity-governance/scripts/check-documentation-parity.py` with the path to `surfaces.json`.
 Record the result and content review. Missing files, unexplained differences
 or incorrect outputs remain open. Preserve local extensions.
 

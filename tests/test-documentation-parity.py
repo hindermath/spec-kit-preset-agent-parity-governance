@@ -79,6 +79,17 @@ class ParityTests(unittest.TestCase):
             if path.parent.name == "commands":
                 self.assertEqual(text.count("{CORE_TEMPLATE}"), 1, path)
 
+    def test_installed_checker_path(self):
+        # DE: Spec Kit schreibt einen bloßen Skriptpfad in den Core-Ordner um.
+        # EN: Spec Kit rewrites a bare script path into the core directory.
+        installed = ".specify/presets/agent-parity-governance/scripts/check-documentation-parity.py"
+        for name in ("commands/speckit.tasks.md", "templates/tasks-addendum.md",
+                     "templates/agent-parity-checklist-template.md"):
+            text = (ROOT / name).read_text(encoding="utf-8")
+            self.assertIn(installed, text, name)
+            self.assertNotIn("`scripts/check-documentation-parity.py`", text, name)
+        self.assertTrue((ROOT / installed.split("agent-parity-governance/")[1]).is_file())
+
     def test_extensions_deviation_and_crlf(self):
         self.check(0, "PASS")
 
