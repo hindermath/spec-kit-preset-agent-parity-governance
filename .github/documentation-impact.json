@@ -30,7 +30,7 @@
     "tests/test-documentation-parity.py",
     "tests/test-release-status.ps1"
   ],
-  "changeSetSha256": "24448b7db53d172c342d65e63eabcda2e3aa336173a64613aa836c4b0784d882",
+  "changeSetSha256": "4bcc060562faf7af6c0369b1c03e8867d9f33fdf56fd1188b74b4938c2ce989b",
   "schemaVersion": "1.2",
   "feature": "field-review-agent-parity",
   "entries": [
@@ -128,6 +128,7 @@
       "validationResults": [
         "PASS 12 parity tests including a missing required file. Verified in isolated macOS test copies.",
         "PASS three-file parity example including local F1 hint and template digest",
+        "PASS v0.6.0 manifest, install examples, documentation and release record checks",
         "PASS v0.6.0 manifest, install examples, documentation and release record checks"
       ],
       "changedPaths": [
