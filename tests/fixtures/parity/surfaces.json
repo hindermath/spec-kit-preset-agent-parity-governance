@@ -18,7 +18,7 @@
       "path": "generated.md",
       "template": "template.md",
       "expected": "approved.md",
-      "templateSha256": "2e469827f05206c6323e01a3de8d344efd6625aedfc164e7d20e4ff146a9be24"
+      "templateSha256": "c99fc62eb01fb5562e436bf6397240d665a0313095d3352bfcbd2da4b2898bf6"
     }
   ]
 }
