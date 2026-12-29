@@ -38,7 +38,7 @@ def unique_object(pairs):
     return obj
 
 
-def check(inventory):
+def check(inventory, required=()):
     rule = block(SOURCE.read_text(encoding="utf-8-sig"), SOURCE)
     root = inventory.resolve().parent
     data = json.loads(inventory.read_text(encoding="utf-8-sig"), object_pairs_hook=unique_object)
@@ -72,6 +72,10 @@ def check(inventory):
         elif row["kind"] == "command":
             commands.append((row, path, text))
 
+    for name in required:
+        if local_file(root, name) not in files:
+            raise ValueError(f"{name}: fehlt im Inventar / missing from inventory")
+
     for row, path, actual in commands:
         if not isinstance(row.get("template"), str) or row["template"] not in templates:
             raise ValueError(f"{row['path']}: Vorlage nicht deklariert / undeclared template")
@@ -89,7 +93,10 @@ def main():
     parser = argparse.ArgumentParser(description="Parität nur lesen / check parity without writing")
     parser.add_argument("inventory", type=Path, help="Projektinventar (JSON) / project inventory (JSON)")
     try:
-        count = check(parser.parse_args().inventory)
+        parser.add_argument("--required", action="append", default=[],
+                            help="Pflichtpfad, wiederholbar / required surface, repeatable")
+        args = parser.parse_args()
+        count = check(args.inventory, args.required)
     except (OSError, ValueError, RuntimeError) as error:
         print(f"Fehler / FAIL: {error}", file=sys.stderr)
         return 1

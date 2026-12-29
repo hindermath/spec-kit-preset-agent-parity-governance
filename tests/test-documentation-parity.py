@@ -53,6 +53,14 @@ class ParityTests(unittest.TestCase):
         self.assertIn(message, result.stderr + result.stdout)
         self.assertEqual(before, {p: p.read_bytes() for p in self.root.rglob("*") if p.is_file()})
 
+    def test_independent_inventory(self):
+        self.put(self.inventory.name, json.dumps({"surfaces": self.rows}))
+        command = [sys.executable, "-B", str(CHECK), str(self.inventory), "--required", "Agent.md"]
+        self.assertEqual(subprocess.run(command, capture_output=True).returncode, 0)
+        self.put("omitted.md", self.rule)
+        self.assertEqual(subprocess.run(command + ["--required", "omitted.md"],
+                                        capture_output=True).returncode, 1)
+
     def test_shipped_guidance(self):
         self.assertIn(START, self.rule)
         mandatory = self.rule.split(START)[1].split(END)[0]
