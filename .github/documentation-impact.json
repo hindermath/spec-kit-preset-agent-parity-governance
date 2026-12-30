@@ -1,15 +1,17 @@
 {
   "schemaVersion": "1.2",
-  "feature": "preset-learner-documentation",
+  "feature": "coordinated-documentation-patch",
   "entries": [
     {
       "changeId": "CHG001",
-      "scope": "Refresh learner paths for the current package",
+      "scope": "Prepare agent-parity-governance v0.6.1",
       "decision": "UpdateRequired",
       "rationale": "Readers need instructions for the current release.",
       "documents": [
         "README.EN.md",
         "README.md",
+        "docs/documentation-closeout.md",
+        "docs/release-0.6.1-validation.md",
         "docs/user-guide.EN.md",
         "docs/user-guide.md"
       ],
@@ -39,21 +41,25 @@
       "criticality": "Usage",
       "reevaluationTrigger": "Package, linked examples or supporting evidence change.",
       "planningReview": "Check README entry points, guides, package versions and the scope of examples.",
-      "finalReview": "Rechecked the bilingual reader paths, release references and examples after integrating the field report links from main. The field evidence retains its original scope.",
+      "finalReview": "Reviewed the package version, paired guides, examples, compatibility notes and historical field evidence against the source changes.",
       "affectedDocuments": [
         "README.EN.md",
         "README.md",
+        "docs/documentation-closeout.md",
+        "docs/release-0.6.1-validation.md",
         "docs/user-guide.EN.md",
         "docs/user-guide.md"
       ],
       "reviewedDocuments": [
         "README.EN.md",
         "README.md",
+        "docs/documentation-closeout.md",
+        "docs/release-0.6.1-validation.md",
         "docs/user-guide.EN.md",
         "docs/user-guide.md"
       ],
       "validationResults": [
-        "PASS Reviewed the two introductions, installation links and example versions against preset.yml."
+        "PASS Package versions, linked guides, release records and bilingual examples match preset.yml. Documentation closeout and the cohort check passed on macOS."
       ],
       "exampleVerification": "Reviewed the two introductions, installation links and example versions against preset.yml.",
       "languageParity": "Reviewed the German and English claims together. Manual accessibility acceptance remains open.",
@@ -63,7 +69,7 @@
           "contains": [
             "specify preset info agent-parity-governance",
             "specify preset resolve ",
-            "v0.6.0"
+            "v0.6.1"
           ],
           "workingDirectory": ".",
           "file": "preset.yml"
@@ -73,7 +79,7 @@
           "contains": [
             "specify preset info agent-parity-governance",
             "specify preset resolve ",
-            "v0.6.0"
+            "v0.6.1"
           ],
           "workingDirectory": ".",
           "file": "preset.yml"
@@ -84,8 +90,15 @@
   "changedPaths": [
     "README.EN.md",
     "README.md",
+    "docs/documentation-closeout.md",
+    "docs/release-0.6.1-preparation.json",
+    "docs/release-0.6.1-validation.md",
     "docs/user-guide.EN.md",
-    "docs/user-guide.md"
+    "docs/user-guide.md",
+    "preset.yml",
+    "tests/fixtures/documentation-package.json",
+    "tests/fixtures/documentation-targets.json",
+    "tests/test-release-status.ps1"
   ],
-  "changeSetSha256": "69b9fbf5ea6b3761a92071c4b53e19d9b5eaab4c164ee404cc5a72d857c59ff4"
+  "changeSetSha256": "164b7aa68bd1403ff4ed2d2a29cfaae3ac5d8ef180a22134f247b5982bb53dc2"
 }

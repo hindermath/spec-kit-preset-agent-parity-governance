@@ -36,7 +36,7 @@ function Test-ReleasePreparation {
             $Value.externalPublicationEvidence -ceq
                 "https://github.com/hindermath/spec-kit-preset-$Id/releases/tag/v$PackageVersion" -and
             $Value.runtimeChanged -is [bool] -and $Value.runtimeChanged -eq $RuntimeChanged -and
-            ($Value.changeKind -ceq 'RequiredSurfaceInventory' -and $Value.previousReleaseVersion -ceq '0.5.0' -and
+            ($Value.changeKind -ceq 'DocumentationPatch' -and $Value.previousReleaseVersion -ceq '0.6.0' -and
                 -not [string]::IsNullOrWhiteSpace($Value.authorizationReference)) -and
             $Value.generatorSchemaChanged -is [bool] -and -not $Value.generatorSchemaChanged
     } catch { return $false }
@@ -103,7 +103,7 @@ $packageVersion = [regex]::Match($manifest, '(?m)^  version: "([^"]+)"').Groups[
 $fixture = Get-Content (Join-Path $PSScriptRoot 'fixtures/documentation-package.json') -Raw | ConvertFrom-Json
 $version = $fixture.publicationEvidenceVersion
 $expectedRuntimeChange = $id -ceq 'agent-parity-governance' -and $packageVersion -ceq '0.6.0'
-Assert-ReleaseStatus ($expectedRuntimeChange -and (Test-Path -LiteralPath (Join-Path $root 'scripts/check-documentation-parity.py') -PathType Leaf)) 'standalone parity verifier'
+Assert-ReleaseStatus ($id -ceq 'agent-parity-governance' -and $packageVersion -ceq '0.6.1' -and (Test-Path -LiteralPath (Join-Path $root 'scripts/check-documentation-parity.py') -PathType Leaf)) 'standalone parity verifier'
 Assert-ReleaseStatus ($fixture.version -ceq $packageVersion -and [version]$version -lt [version]$packageVersion) 'explicit earlier publication record, not current-package publication'
 $preparation = Get-Content (Join-Path $root "docs/release-$packageVersion-preparation.json") -Raw | ConvertFrom-Json
 Assert-ReleaseStatus ($preparation.presetId -ceq $id -and $preparation.packageVersion -ceq $packageVersion -and
