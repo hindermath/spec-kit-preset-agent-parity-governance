@@ -1,10 +1,10 @@
 # Agent Parity Governance – Anleitung
 
-<!-- current-package: 0.5.0 -->
+<!-- current-package: 0.6.0 -->
 
 [English](user-guide.EN.md) · [Technische Referenz](../README.md)
 
-**v0.5.0** · [Veröffentlichung](https://github.com/hindermath/spec-kit-preset-agent-parity-governance/releases/tag/v0.5.0) · [Versionshinweise v0.5.0](release-0.5.0-validation.md) · [Früherer Nachweis v0.4.4](release-0.4.4-validation.md)
+**v0.6.0** · [Veröffentlichung](https://github.com/hindermath/spec-kit-preset-agent-parity-governance/releases/tag/v0.6.0) · [Versionshinweise v0.6.0](release-0.6.0-validation.md) · [Früherer Nachweis v0.4.4](release-0.4.4-validation.md)
 
 [Start](#start) · [Beispiel](#example) · [Begriffe](#terms) · [Rollen](#routing) · [Fehlerhilfe](#help) · [Quellen](#references)
 
@@ -27,7 +27,7 @@ specify preset info agent-parity-governance
 specify preset resolve agent-parity-checklist-template
 ~~~
 
-`info` soll `agent-parity-governance` in Version v0.5.0 zeigen. `resolve` zeigt, aus welcher Quelle die Vorlage stammt. Prüfe diese Quelle vor der Nutzung. Bei Abweichungen kläre zuerst das Projektprofil.
+`info` soll `agent-parity-governance` in Version v0.6.0 zeigen. `resolve` zeigt, aus welcher Quelle die Vorlage stammt. Prüfe diese Quelle vor der Nutzung. Bei Abweichungen kläre zuerst das Projektprofil.
 
 <a id="example"></a>
 

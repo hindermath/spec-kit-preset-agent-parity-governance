@@ -4,9 +4,9 @@
   "entries": [
     {
       "changeId": "CHG001",
-      "scope": "Align preset entry points, German and English guides and practical examples",
+      "scope": "Refresh learner paths for the current package",
       "decision": "UpdateRequired",
-      "rationale": "Learners need the same starting conditions, instructions and limits across languages and projects.",
+      "rationale": "Readers need instructions for the current release.",
       "documents": [
         "README.EN.md",
         "README.md",
@@ -24,22 +24,22 @@
         "README.EN.md -> docs/user-guide.EN.md"
       ],
       "canonicalSource": "README.md",
-      "navigationImpact": "Linked the two introductions, guides and technical reference",
+      "navigationImpact": "Check the paired learner guides.",
       "documentClass": "ActiveSemantic",
-      "languageStrategy": "German first with linked English README and user guide.",
+      "languageStrategy": "German first, equivalent English text.",
       "languagePartners": [
         "README.EN.md",
         "docs/user-guide.EN.md"
       ],
-      "platformAndExampleProof": "macOS: checked both guides against the package and roles. Ran the documentation checks and verified info and resolve in a disposable project with all sixteen local presets. Native Windows and Linux execution and assistive technology acceptance remain unverified locally.",
+      "platformAndExampleProof": "macOS documentation checks. No new runtime or assistive technology test.",
       "distributionClass": "sourceOnly",
       "homeSyncRequired": false,
       "evidence": "README.md",
-      "risk": "Outdated instructions can cause users to work in the wrong project or apply the wrong version.",
+      "risk": "Evidence for an earlier version could be mistaken for a current acceptance result.",
       "criticality": "Usage",
-      "reevaluationTrigger": "A command, version, learner requirement or supported platform changes.",
-      "planningReview": "Trace both languages from the README to setup, examples, troubleshooting and the declared commands.",
-      "finalReview": "macOS: checked both guides against the package and roles. Ran the documentation checks and verified info and resolve in a disposable project with all sixteen local presets.",
+      "reevaluationTrigger": "Package, linked examples or supporting evidence change.",
+      "planningReview": "Check README entry points, guides, package versions and the scope of examples.",
+      "finalReview": "Reviewed the two introductions, installation links and example versions against preset.yml.",
       "affectedDocuments": [
         "README.EN.md",
         "README.md",
@@ -53,17 +53,17 @@
         "docs/user-guide.md"
       ],
       "validationResults": [
-        "PASS macOS: checked both guides against the package and roles. Ran the documentation checks and verified info and resolve in a disposable project with all sixteen local presets."
+        "PASS Reviewed the two introductions, installation links and example versions against preset.yml."
       ],
-      "exampleVerification": "macOS: checked both guides against the package and roles. Ran the documentation checks and verified info and resolve in a disposable project with all sixteen local presets.",
-      "languageParity": "German and English cover the same audience and steps. Manual accessibility verification remains open.",
+      "exampleVerification": "Reviewed the two introductions, installation links and example versions against preset.yml.",
+      "languageParity": "Reviewed the German and English claims together. Manual accessibility acceptance remains open.",
       "exampleChecks": [
         {
           "document": "docs/user-guide.md",
           "contains": [
             "specify preset info agent-parity-governance",
             "specify preset resolve ",
-            "v0.5.0"
+            "v0.6.0"
           ],
           "workingDirectory": ".",
           "file": "preset.yml"
@@ -73,7 +73,7 @@
           "contains": [
             "specify preset info agent-parity-governance",
             "specify preset resolve ",
-            "v0.5.0"
+            "v0.6.0"
           ],
           "workingDirectory": ".",
           "file": "preset.yml"
@@ -87,5 +87,5 @@
     "docs/user-guide.EN.md",
     "docs/user-guide.md"
   ],
-  "changeSetSha256": "97f48924f753cc332951a7ebc0c271d95c2664a8e96042920d9e17c2a95b032f"
+  "changeSetSha256": "1c4d7eda426530f222e55fb706d012985501da09748b4f468f3a07fe4e299fb5"
 }
