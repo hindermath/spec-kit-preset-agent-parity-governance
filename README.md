@@ -1,6 +1,6 @@
 # Agent Parity Governance
 
-<!-- current-package: 0.6.0 -->
+<!-- current-package: 0.6.1 -->
 
 [Anleitung auf Deutsch](docs/user-guide.md) · [English overview](README.EN.md) · [English guide](docs/user-guide.EN.md)
 
@@ -10,13 +10,17 @@ Prüfe, ob alle eingesetzten KI-Assistenten dieselben gemeinsamen Regeln erhalte
 
 ## Einstieg / Getting started
 
-**v0.6.0** · Spec Kit `>=0.8.0` · Priorität / Priority **60**
+**v0.6.1** · Spec Kit `>=0.8.0` · Priorität / Priority **60**
 
 1. Öffne den Hauptordner deines Spec-Kit-Projekts mit `.specify`. Prüfe den Pfad mit `Get-Location` in PowerShell 7 oder `pwd` in Bash.
 2. Prüfe mit `specify preset list`, was bereits installiert ist. Wenn das Preset aufgelistet ist, vergleiche die Ausgabe von `specify preset info agent-parity-governance` mit der [Paketbeschreibung](preset.yml).
 3. Fehlt das Preset, prüfe die Voraussetzungen und das freigegebene Archiv vor der [Installation](#preset-install). Ist es vorhanden, beginne mit dem [Beispiel](docs/user-guide.md#example).
 
-[Veröffentlichung](https://github.com/hindermath/spec-kit-preset-agent-parity-governance/releases/tag/v0.6.0) · [Versionshinweise v0.6.0](docs/release-0.6.0-validation.md) · [Früherer Nachweis v0.4.4](docs/release-0.4.4-validation.md)
+[Veröffentlichung](https://github.com/hindermath/spec-kit-preset-agent-parity-governance/releases) · [Versionshinweise v0.6.1](docs/release-0.6.1-validation.md) · [Früherer Nachweis v0.4.4](docs/release-0.4.4-validation.md)
+
+Installiere v0.6.1 erst, wenn die Version und ihr geprüftes Archiv auf der Release-Seite verfügbar sind.
+
+Install v0.6.1 only once the release page lists this version and its verified archive.
 
 **English**
 
@@ -40,7 +44,7 @@ Prüfe nach Installation und Aktualisierung je aktiviertem Agenten den tatsächl
 
 <span lang="en">After installation and update, compare each enabled agent’s resolved command, roles, templates and help with the approved source. Record missing and stale content separately from required regeneration. Preserve local overrides, preview changes and compare again after authorized regeneration. Missing contributions, unresolved placeholders or an invalid script path in a generated command block acceptance. For multiple sources verify the full composition. Regenerate affected outputs from that verified composition.</span>
 
-Version: `0.6.0`
+Version: `0.6.1`
 Status: Veröffentlichung über die Release-Seite prüfen / verify publication on the release page
 Priority: `60`
 Requires: Spec-Kit `>=0.8.0` (uses the `wrap` and `append` composition
@@ -199,7 +203,7 @@ shared and which are intentionally agent-specific.*
 ### Veröffentlichter Tag / Published Tag
 
 ```bash
-specify preset add --from https://github.com/hindermath/spec-kit-preset-agent-parity-governance/archive/refs/tags/v0.6.0.zip --priority 60
+specify preset add --from https://github.com/hindermath/spec-kit-preset-agent-parity-governance/archive/refs/tags/v0.6.1.zip --priority 60
 specify preset info agent-parity-governance
 ```
 

@@ -1,10 +1,10 @@
 # Agent Parity Governance – User guide
 
-<!-- current-package: 0.6.0 -->
+<!-- current-package: 0.6.1 -->
 
 [Deutsch](user-guide.md) · [English overview](../README.EN.md) · [Technical reference](../README.md)
 
-**v0.6.0** · [Release](https://github.com/hindermath/spec-kit-preset-agent-parity-governance/releases/tag/v0.6.0) · [Version notes v0.6.0](release-0.6.0-validation.md) · [Earlier record v0.4.4](release-0.4.4-validation.md)
+**v0.6.1** · [Release](https://github.com/hindermath/spec-kit-preset-agent-parity-governance/releases) · [Version notes v0.6.1](release-0.6.1-validation.md) · [Earlier record v0.4.4](release-0.4.4-validation.md)
 
 [Start](#start) · [Example](#example) · [Terms](#terms) · [Roles](#routing) · [Troubleshooting](#help) · [Sources](#references)
 
@@ -27,7 +27,7 @@ specify preset info agent-parity-governance
 specify preset resolve agent-parity-checklist-template
 ~~~
 
-Expect `info` to show `agent-parity-governance` at v0.6.0. `resolve` shows which source provides the template. Check that source before use. If it differs, check the project profile first.
+Expect `info` to show `agent-parity-governance` at v0.6.1. `resolve` shows which source provides the template. Check that source before use. If it differs, check the project profile first.
 
 <a id="example"></a>
 
